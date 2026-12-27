@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#102b43">
+  <title>Mah — O Primeiro Horizonte</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="progress" aria-hidden="true"></div>
+  <div class="stars" id="particles" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <a href="#inicio" class="brand">M.</a>
+    <button id="musicButton" class="pill" aria-pressed="false">♫ Ouvir música</button>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="photo" aria-hidden="true"></div>
+      <div class="hero-content">
+        <h1>O Primeiro<br>Horizonte</h1>
+        <p>Para a Mah: uma amizade feita de conversas, que deixa os dias mais leves mesmo de longe.</p>
+        <a class="pill" href="#conversas">Começar pelo começo</a>
+      </div>
+    </section>
+
+    <section class="section" id="conversas">
+      <h2>Começou com<br>uma conversa.</h2>
+      <p>Sem plano nenhum, e sem imaginar que viraria parte boa da rotina.</p>
+      <div class="chat">
+        <p class="msg reveal">Um “oi” despretensioso.</p>
+        <p class="msg me reveal">Um assunto que puxou outro.</p>
+        <p class="msg reveal">Brincadeiras que só a gente entende.</p>
+        <p class="msg me reveal">E quando vi, já tinha passado um tempão.</p>
+      </div>
+    </section>
+
+    <section class="section" id="detalhes">
+      <h2>As pequenas coisas<br>também contam.</h2>
+      <p>O “como foi seu dia?”, a mensagem que chega do nada, o assunto que começa sério e termina em risada.</p>
+      <p>Nada disso parece grande na hora. Mas é assim, um pouquinho por vez, que alguém ganha um lugar de consideração na nossa vida.</p>
+    </section>
+
+    <section class="section garden" id="jardim">
+      <h2>Um campo de<br>coisas boas.</h2>
+      <p>Toque em cada flor.</p>
+      <div class="flowers">
+        <button class="flower" style="--c:#f0a9c4" data-msg="Carinho: o jeito de deixar qualquer conversa mais acolhedora."><i>✿</i>Carinho</button>
+        <button class="flower" style="--c:#ffd36e" data-msg="Risadas: aquelas que chegam no meio de um dia comum e salvam o resto dele."><i>❀</i>Risadas</button>
+        <button class="flower" style="--c:#c9b5f0" data-msg="Consideração: lembrar, perguntar como foi e escutar a resposta."><i>✾</i>Consideração</button>
+        <button class="flower" style="--c:#ffb092" data-msg="Companhia: mesmo por uma tela, o tempo passa sem a gente perceber."><i>❁</i>Companhia</button>
+      </div>
+      <p class="bloom" id="bloom" aria-live="polite">Cada uma guarda um pedacinho dessa amizade.</p>
+    </section>
+
+    <section class="section ocean" id="oceano">
+      <h2>Um oceano de distância<br>ainda cabe numa conversa.</h2>
+      <p>A gente nunca se encontrou pessoalmente, e mesmo assim a sua presença faz diferença. Quem sabe um dia tenha lugar para conhecer e história para contar fora da tela. Até lá, cada conversa já faz parte do caminho.</p>
+      <div class="wave" aria-hidden="true"></div>
+    </section>
+
+    <section class="section" id="2027">
+      <h2>Que 2027 seja<br>um ano bonito.</h2>
+      <p>Que não faltem motivos para sorrir, espaço para crescer, sonhos para perseguir e gente que faça bem ao seu caminho.</p>
+      <p>E que a vida ainda reserve muitas histórias boas para você.</p>
+    </section>
+
+    <section class="section final" id="final">
+      <details class="surprise">
+        <summary class="pill">Clique aqui para uma última surpresa</summary>
+      <article class="letter">
+        <p class="hello">Antes de ir...</p>
+        <h2>Essa homenagem<br>é para você, Mah.</h2>
+        <p>Obrigado por fazer parte de tantas conversas, momentos e pequenos capítulos.</p>
+        <p>Algumas pessoas chegam sem fazer barulho e, quando a gente vê, já fazem os dias ganharem novas cores. É bom ter com quem dividir uma novidade, uma bobagem qualquer ou aquele dia que não foi lá essas coisas.</p>
+        <p>Essa amizade ainda está sendo construída, e eu gosto disso: tem muito assunto pela frente, muita brincadeira para inventar e muita coisa para conhecer um do outro.</p>
+        <p>Que você siga com calma, coragem e motivos para sorrir. E, quando precisar conversar, sabe onde me encontrar.</p>
+        <p class="signature">Com carinho, de alguém que torce por você.</p>
+      </article>
+      </details>
+      <a class="pill" href="#inicio">Voltar ao começo</a>
+    </section>
+  </main>
+
+  <audio id="backgroundMusic" src="assets/medieval.mp3" loop preload="none"></audio>
+  <script src="script.js"></script>
+</body>
+</html>
